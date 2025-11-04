@@ -1,0 +1,38 @@
+body {
+    font-family: sans-serif;
+    margin: 20px;
+}
+
+#quiz-container {
+    margin-bottom: 20px;
+}
+
+.pregunta {
+    margin-bottom: 20px;
+}
+
+.pregunta h3 {
+    margin-bottom: 10px;
+}
+
+.opciones {
+    list-style-type: none;
+    padding: 0;
+}
+
+.opciones li {
+    margin-bottom: 5px;
+}
+
+#submit-btn {
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+#resultado-container {
+    margin-top: 20px;
+    font-weight: bold;
+}
